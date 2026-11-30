@@ -6,6 +6,7 @@
 - 3 việc trang làm được: (1) giới thiệu dịch vụ, (2) nêu lợi ích và quy trình,
 (3) có form đăng ký minh họa.
 - Chưa làm: gửi form, lưu dữ liệu, đăng nhập, thanh toán.
+- Các file html, css và javascript tách riêng ra
 ## Wireframe chữ (6 khối)
 1. Header: logo Tư vấn Xanh, menu 3 mục, nút "Đăng ký tư vấn".
 2. Hero: tiêu đề, 1-2 dòng mô tả, nút chính "Đăng ký tư vấn".
